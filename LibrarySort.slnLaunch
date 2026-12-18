@@ -1,0 +1,11 @@
+[
+  {
+    "Name": "LibrarySort.WinForms",
+    "Projects": [
+      {
+        "Path": "src\\LibrarySort.WinForms\\LibrarySort.WinForms.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
